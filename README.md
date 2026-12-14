@@ -17,6 +17,8 @@ Projekty w języku R
 Trzy projekty algorytmiczne napisane od zera w czystym R (bez zewnętrznych bibliotek).
 
 Pliki:
-maze.R  Szuka ścieżki między dwoma punktami w labiryncie (DFS) i rysuje siatkę oraz trasę.
-queue.R  Symuluje kolejkę do kilku stanowisk (tryb zwykły i priorytetowy) oraz generuje wykres czasu oczekiwania i obsługi.
-recommendations.R  Poleca najlepsze produkty na podstawie podobieństwa użytkowników (korelacja Pearsona) w macierzy ocen z brakującymi wartościami.
+maze.R - Szuka ścieżki między dwoma punktami w labiryncie (DFS) i rysuje siatkę oraz trasę.
+
+queue.R - Symuluje kolejkę do kilku stanowisk (tryb zwykły i priorytetowy) oraz generuje wykres czasu oczekiwania i obsługi.
+
+recommendations.R - Poleca najlepsze produkty na podstawie podobieństwa użytkowników (korelacja Pearsona) w macierzy ocen z brakującymi wartościami.
