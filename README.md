@@ -4,7 +4,7 @@ Three algorithmic and data processing projects written from scratch in Base R (n
 
 Files:
 maze.R - Finds a path between two points in a maze (DFS) and draws the grid and route.
-<img width="694" height="690" alt="image" src="https://github.com/user-attachments/assets/6045c640-3993-4078-8656-8dd15e401418" />
+<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/6045c640-3993-4078-8656-8dd15e401418" />
 
 queue.R - Simulates a multi-server queue (FIFO and priority modes) and plots customer wait/service times.
 <img width="450" height="420" alt="image" src="https://github.com/user-attachments/assets/8d6cdf65-6be1-4bde-b0d0-502bab5363bc" />
