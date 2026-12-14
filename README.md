@@ -13,6 +13,10 @@ recommendations.R - Recommends top items based on user similarity (Pearson corre
 
 
 
+
+
+
+
 Projekty w języku R
 Trzy projekty algorytmiczne napisane od zera w czystym R (bez zewnętrznych bibliotek).
 
